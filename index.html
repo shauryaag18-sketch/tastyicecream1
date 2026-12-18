@@ -1,0 +1,119 @@
+<title>Tasty Ice-Cream</title>
+<meta name="claude:search" content="Website for Tasty Ice-Cream, an ice-cream shop in Bopal, Ahmedabad. Shows the flavour menu with prices, opening hours, address and contact details in a berry, mango and pistachio colour style.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+/* Layout: berry hero with cone, two-column flavour board, visit panel */
+:root{--bg:#eef8ee;--card:#fff;--fg:#2c1431;--muted:#6d5772;--berry:#5b1f5e;--on:#fff6ea;--mango:#ffb52e;--line:#d5e6d6;
+--head:'Fredoka',system-ui,sans-serif;--body:'Nunito Sans',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0e1f;--card:#27162d;--fg:#f8edf6;--muted:#c3adc6;--berry:#47184a;--line:#40284a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a0e1f;--card:#27162d;--fg:#f8edf6;--muted:#c3adc6;--berry:#47184a;--line:#40284a;color-scheme:dark}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--body)}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hero{background:var(--berry);color:var(--on);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-block:18px;font-family:var(--head)}
+nav a{color:var(--on);text-decoration:none;margin-left:18px}
+nav a:first-child{margin-left:0}
+.top{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:24px;padding-block:24px 48px}
+h1{font-size:clamp(3rem,9vw,5.5rem);font-weight:600}
+h1 span{color:var(--mango);display:block}
+.lead{font-size:1.15rem;margin:14px 0 22px;max-width:40ch}
+.status{display:inline-block;border:1px solid currentColor;border-radius:99px;padding:4px 14px;font-weight:700;margin-bottom:18px}
+.btn{display:inline-block;font:600 1rem var(--head);padding:11px 22px;border-radius:99px;background:var(--mango);color:#2c1431;text-decoration:none;border:0;cursor:pointer}
+.cone{width:100%;max-width:240px;justify-self:center}
+section{padding-block:48px}
+h2{font-size:2.2rem}
+.sub{color:var(--muted);margin:6px 0 22px}
+.menu{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:10px}
+.menu li,.info{background:var(--card);border:1px solid var(--line);border-radius:18px}
+.menu li{display:flex;align-items:center;gap:12px;padding:12px 14px}
+.dot{flex:none;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff9,#0000 45%),var(--c)}
+.n{flex:1;min-width:0}
+h3{font-size:1.1rem;font-weight:500}
+.n p{font-size:.86rem;color:var(--muted)}
+.p{display:grid;grid-template-columns:repeat(2,3.6em);text-align:right;font-variant-numeric:tabular-nums}
+.key{color:var(--muted);font-size:.85rem;margin-bottom:10px}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.info{padding:20px;min-width:0;overflow-wrap:anywhere}
+.info h3{margin-bottom:10px}
+.info a{color:var(--fg)}
+.info .btn{color:#2c1431;margin-top:14px}
+address{font-style:normal}
+footer{border-top:1px solid var(--line);padding-block:20px;color:var(--muted);font-size:.9rem}
+@media(max-width:640px){.top{grid-template-columns:1fr}.cone{max-width:150px}}
+</style>
+<header class="hero">
+<nav class="wrap"><strong>Tasty Ice-Cream</strong><div><a href="#menu">Menu</a><a href="#visit">Visit us</a></div></nav>
+<div class="wrap top">
+<div>
+<div class="status" id="status">Open Monday to Saturday, 5 to 10 pm</div>
+<h1>Tasty <span>Ice-Cream</span></h1>
+<p class="lead">Cool scoops for your evenings in Bopal, Ahmedabad.</p>
+<a class="btn" href="#menu">See flavours and prices</a>
+</div>
+<svg class="cone" viewBox="0 0 200 320" role="img" aria-label="Ice-cream cone with three scoops">
+<path d="M52 170 L100 312 L148 170Z" fill="#d9943f"/>
+<path d="M66 180 L122 248 M90 176 L134 213 M134 180 L78 248 M110 176 L66 213" stroke="#a86a24" stroke-width="4" fill="none"/>
+<circle cx="100" cy="155" r="55" fill="#b9d977"/>
+<circle cx="100" cy="103" r="49" fill="#f28ca6"/>
+<circle cx="100" cy="56" r="42" fill="#ffb52e"/>
+<circle cx="84" cy="40" r="10" fill="#fff" opacity=".45"/>
+</svg>
+</div>
+</header>
+<main class="wrap">
+<section id="menu">
+<h2>Flavours and prices</h2>
+<p class="sub">Sample menu. Please confirm prices at the shop.</p>
+<p class="key">Prices shown as single scoop, then double scoop.</p>
+<ul class="menu">
+<li><span class="dot" style="--c:#f6e7b8"></span><div class="n"><h3>Vanilla</h3><p>Classic and creamy</p></div><div class="p"><b>₹40</b><b>₹70</b></div></li>
+<li><span class="dot" style="--c:#f28ca6"></span><div class="n"><h3>Strawberry</h3><p>Fruity and pink</p></div><div class="p"><b>₹50</b><b>₹90</b></div></li>
+<li><span class="dot" style="--c:#7a4a32"></span><div class="n"><h3>Chocolate</h3><p>Rich cocoa</p></div><div class="p"><b>₹60</b><b>₹110</b></div></li>
+<li><span class="dot" style="--c:#ffb52e"></span><div class="n"><h3>Mango</h3><p>Sweet ripe mango</p></div><div class="p"><b>₹60</b><b>₹110</b></div></li>
+<li><span class="dot" style="--c:#e59a3c"></span><div class="n"><h3>Butterscotch</h3><p>With crunchy praline</p></div><div class="p"><b>₹60</b><b>₹110</b></div></li>
+<li><span class="dot" style="--c:#7d3c78"></span><div class="n"><h3>Black Currant</h3><p>Tangy berry</p></div><div class="p"><b>₹70</b><b>₹130</b></div></li>
+<li><span class="dot" style="--c:#d9c64a"></span><div class="n"><h3>Kesar Pista</h3><p>Saffron and pistachio</p></div><div class="p"><b>₹80</b><b>₹150</b></div></li>
+<li><span class="dot" style="--c:#f7c548"></span><div class="n"><h3>Rajbhog</h3><p>Saffron, nuts and cardamom</p></div><div class="p"><b>₹80</b><b>₹150</b></div></li>
+<li><span class="dot" style="--c:#e9efe3"></span><div class="n"><h3>Tender Coconut</h3><p>Light and fresh</p></div><div class="p"><b>₹80</b><b>₹150</b></div></li>
+<li><span class="dot" style="--c:#b9aea6"></span><div class="n"><h3>Cookies and Cream</h3><p>Chocolate biscuit chunks</p></div><div class="p"><b>₹80</b><b>₹150</b></div></li>
+<li><span class="dot" style="--c:#d8b384"></span><div class="n"><h3>American Dry Fruits</h3><p>Loaded with nuts</p></div><div class="p"><b>₹90</b><b>₹170</b></div></li>
+<li><span class="dot" style="--c:#a9646b"></span><div class="n"><h3>Anjeer</h3><p>Real fig pieces</p></div><div class="p"><b>₹90</b><b>₹170</b></div></li>
+</ul>
+</section>
+<section id="visit">
+<h2>Visit us</h2>
+<p class="sub">Drop in after 5 pm.</p>
+<div class="visit">
+<div class="info"><h3>Address</h3><address>4 Krishna Complex,<br>Near Arohi Villa,<br>Bopal, Ahmedabad 380058</address>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Krishna+Complex+near+Arohi+Villa+Bopal+Ahmedabad+380058">Get directions</a></div>
+<div class="info"><h3>Opening hours</h3><p>Monday to Saturday<br><strong>5:00 pm to 10:00 pm</strong></p><p>Sunday closed</p></div>
+<div class="info"><h3>Contact</h3><p>Phone: <a href="tel:+918320350360">8320350360</a></p><p>Email: <a href="mailto:sushrutpatch@gmail.com">sushrutpatch@gmail.com</a></p>
+<button class="btn" id="copy" type="button">Copy phone number</button></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap">Tasty Ice-Cream, Bopal, Ahmedabad</div></footer>
+<script>
+(function(){
+function tick(){
+ var d=new Date(Date.now()+19800000),day=d.getUTCDay(),h=d.getUTCHours();
+ var open=day!==0&&h>=17&&h<22,t;
+ if(open)t="Open now until 10 pm";
+ else if(day!==0&&h<17)t="Closed now, opens today at 5 pm";
+ else if(day===6||(day===0))t="Closed now, opens Monday at 5 pm";
+ else t="Closed now, opens tomorrow at 5 pm";
+ document.getElementById("status").textContent=t;
+}
+tick();setInterval(tick,60000);
+var b=document.getElementById("copy");
+b.onclick=function(){
+ var fail=function(){b.textContent="Select the number above to copy"};
+ try{navigator.clipboard.writeText("8320350360").then(function(){b.textContent="Copied"},fail)}catch(e){fail()}
+};
+})();
+</script>
